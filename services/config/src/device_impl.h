@@ -66,6 +66,7 @@
 #ifndef __DEVICE_IMPL_H__
 #define __DEVICE_IMPL_H__
 
+#include <mutex>
 #include <vendor/display/config/2.0/IDisplayConfig.h>
 #include <hidl/HidlSupport.h>
 #include <log/log.h>
